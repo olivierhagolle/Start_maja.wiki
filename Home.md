@@ -18,7 +18,7 @@ MAJA's native output data format is explained in the document "user, installatio
 3. [Example workflow](#workflow)
 4. [Docker](#docker)
 
-!(Sample of MAJA's output)[http://www.cesbio.ups-tlse.fr/multitemp/wp-content/uploads/2017/05/20160406.png]
+![Sample output with outlined cloud contours](http://www.cesbio.ups-tlse.fr/multitemp/wp-content/uploads/2017/05/20160406.png)
 
 
 <a name="test"></a>
